@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Columns for Visualization</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Select Columns for Visualization</h1>
+    <form method="POST" action="{{ url_for('data_visualization') }}">
+        <label for="chart_type">Select chart type:</label>
+        <select name="chart_type" id="chart_type">
+            <option value="scatter">Scatter Plot</option>
+            <option value="line">Line Plot</option>
+            <option value="bar">Bar Plot</option>
+            <option value="hist">Histogram</option>
+        </select>
+        <br><br>
+        <label for="x_column">Select X-axis column:</label>
+        <select name="x_column" id="x_column">
+            {% for column in columns %}
+            <option value="{{ column }}">{{ column }}</option>
+            {% endfor %}
+        </select>
+        <br><br>
+        <label for="y_column">Select Y-axis column:</label>
+        <select name="y_column" id="y_column">
+            {% for column in columns %}
+            <option value="{{ column }}">{{ column }}</option>
+            {% endfor %}
+        </select>
+        <br><br>
+        <input type="submit" value="Generate Plot">
+    </form>
+</body>
+</html>

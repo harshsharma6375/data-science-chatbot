@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Model Training - Select Columns</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Data Science Command Center</h1>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/data-analysis">Data Analysis</a>
+                <a href="/ml-model-training">ML Model Training</a>
+                <a href="/ml-concepts-explanation">ML Concepts</a>
+                <a href="/data-visualization">Data Visualization</a>
+                <a href="/research-paper-summarization">Paper Summarization</a>
+                <a href="/cloud-task-automation">Cloud Automation</a>
+            </nav>
+        </header>
+        <main>
+            <h2>Select Columns for Model Training</h2>
+            <div class="form-container">
+                <form action="/ml-model-training" method="post">
+                    <label for="target_column">Select Target Column:</label>
+                    <select name="target_column" class="text-input">
+                        {% for column in columns %}
+                        <option value="{{ column }}">{{ column }}</option>
+                        {% endfor %}
+                    </select>
+
+                    <label for="feature_columns">Select Feature Columns:</label>
+                    <select name="feature_columns" class="text-input" multiple>
+                        {% for column in columns %}
+                        <option value="{{ column }}">{{ column }}</option>
+                        {% endfor %}
+                    </select>
+
+                    <label for="scaling_columns">Select Columns to Scale:</label>
+                    <select name="scaling_columns" class="text-input" multiple>
+                        {% for column in columns %}
+                        <option value="{{ column }}">{{ column }}</option>
+                        {% endfor %}
+                    </select>
+
+                    <label for="model_type">Select Model Type:</label>
+                    <select name="model_type" class="text-input">
+                        <option value="Classification">Classification</option>
+                        <option value="Regression">Regression</option>
+                    </select>
+
+                    <input type="submit" value="Train Model" class="submit-btn">
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

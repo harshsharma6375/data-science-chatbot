@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Make a Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Make a Prediction</h1>
+    <form method="POST">
+        {% for column in columns %}
+        <label for="{{ column }}">{{ column }}</label>
+        <input type="text" id="{{ column }}" name="{{ column }}" required><br><br>
+        {% endfor %}
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Command Center</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Data Science Command Center</h1>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/data-analysis">Data Analysis</a>
+                <a href="/ml-model-training">ML Model Training</a>
+                <a href="/ml-concepts-explanation">ML Concepts</a>
+                <a href="/data-visualization">Data Visualization</a>
+                <a href="/research-paper-summarization">Paper Summarization</a>
+                <a href="/cloud-task-automation">Cloud Automation</a>
+            </nav>
+        </header>
+        <main>
+            {% if not db_available %}
+            <div class="welcome-message">
+                <p style="color: red;">Database not connected. Please check your settings.js file.</p>
+            </div>
+            {% endif %}
+            <div class="welcome-message">
+                <p>Welcome to the Data Science Command Center! Pick a tool below to get started.</p>
+            </div>
+
+            <section class="cards">
+                <a class="card" href="/data-analysis">
+                    <img src="/static/img/data_analysis.svg" alt="Data Analysis">
+                    <h3>Data Analysis</h3>
+                    <p>Upload a dataset, preview it, and get descriptive statistics and visualizations.</p>
+                </a>
+
+                <a class="card" href="/ml-model-training">
+                    <img src="/static/img/ml_model_training.svg" alt="ML Model Training">
+                    <h3>ML Model Training</h3>
+                    <p>Train models quickly with your dataset and see training outputs and metrics.</p>
+                </a>
+
+                <a class="card" href="/ml-concepts-explanation">
+                    <img src="/static/img/ml_concepts.svg" alt="ML Concepts Explanation">
+                    <h3>ML Concepts</h3>
+                    <p>Get concise explanations of machine learning concepts and algorithms.</p>
+                </a>
+
+                <a class="card" href="/data-visualization">
+                    <img src="/static/img/data_visualization.svg" alt="Data Visualization">
+                    <h3>Data Visualization</h3>
+                    <p>Generate charts from your data: bar, scatter, line and more.</p>
+                </a>
+
+                <a class="card" href="/research-paper-summarization">
+                    <img src="/static/img/research_paper.svg" alt="Research Paper Summarization">
+                    <h3>Paper Summarization</h3>
+                    <p>Paste a paper URL to get a short, readable summary of the research.</p>
+                </a>
+
+                <a class="card" href="/cloud-task-automation">
+                    <img src="/static/img/cloud_task.svg" alt="Cloud Task Automation">
+                    <h3>Cloud Automation</h3>
+                    <p>Start/stop cloud instances and trigger simple cloud tasks.</p>
+                </a>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

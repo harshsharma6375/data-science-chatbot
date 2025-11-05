@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "agentic-tools": {
+      "command": "npx",
+      "args": ["-y", "@pimzino/agentic-tools-mcp"]
+    },
+    "bash": {
+      "command": "npx",
+      "args": ["bash-mcp"]
+    },
+    "python-ml": {
+      "command": "python",
+      "args": ["-m", "mcp_python_ml"]
+    },
+    "sql-manager": {
+      "command": "python",
+      "args": ["-m", "mcp_sql_handler"]
+    },
+    "data-visualizer": {
+      "command": "python",
+      "args": ["-m", "mcp_viz"]
+    },
+    "paper-summarizer": {
+      "command": "python",
+      "args": ["-m", "mcp_summarizer"]
+    },
+    "cloud-automation": {
+      "command": "npx",
+      "args": ["-y", "@pimzino/cloud-tasks-mcp"]
+    }
+  }
+}

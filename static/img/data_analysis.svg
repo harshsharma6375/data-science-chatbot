@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0b2a3a" />
+  <g fill="#9ad3f5" font-family="Arial, Helvetica, sans-serif">
+    <rect x="40" y="60" width="120" height="220" rx="6" fill="#123" opacity="0.9" />
+    <rect x="180" y="100" width="120" height="180" rx="6" fill="#145" opacity="0.95" />
+    <rect x="320" y="40" width="120" height="240" rx="6" fill="#167" opacity="0.95" />
+  </g>
+  <text x="40" y="330" fill="#bfe6ff" font-size="28">Data</text>
+  <text x="120" y="330" fill="#bfe6ff" font-size="28">Analysis</text>
+</svg>

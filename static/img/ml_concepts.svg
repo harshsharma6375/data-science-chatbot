@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#08121b" />
+  <g fill="#f6d365" font-family="Arial, Helvetica, sans-serif">
+    <rect x="80" y="60" width="640" height="120" rx="8" fill="#0c2430" />
+    <circle cx="200" cy="220" r="36" fill="#0c2430" />
+    <circle cx="320" cy="220" r="36" fill="#0c2430" />
+    <circle cx="440" cy="220" r="36" fill="#0c2430" />
+  </g>
+  <text x="40" y="380" fill="#dbeaf8" font-size="28">ML Concepts</text>
+</svg>

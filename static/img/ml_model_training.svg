@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#071025" />
+  <g fill="#9be7d1">
+    <circle cx="150" cy="150" r="60" fill="#0b3d2e" />
+    <circle cx="280" cy="110" r="40" fill="#0b3d2e" />
+    <circle cx="400" cy="170" r="30" fill="#0b3d2e" />
+    <path d="M520 260 L650 150" stroke="#9be7d1" stroke-width="6" stroke-linecap="round" />
+  </g>
+  <text x="40" y="380" fill="#bfe6ff" font-size="28">ML Model</text>
+  <text x="200" y="380" fill="#bfe6ff" font-size="28">Training</text>
+</svg>
